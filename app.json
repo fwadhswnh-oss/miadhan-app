@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "مِئذان",
+    "slug": "miadhan",
+    "scheme": "miethan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "jo.miethan.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "نستخدم موقعك بإذنك لحساب مواقيت الصلاة واتجاه القبلة على جهازك."
+      }
+    },
+    "android": {
+      "package": "jo.miethan.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#162a50",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/art/notification.png"
+      },
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/art/notification.png",
+          "color": "#d8ac5f",
+          "sounds": [
+            "./assets/audio/call.wav",
+            "./assets/audio/call2.wav"
+          ]
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true,
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "مِئذان",
+      "backgroundColor": "#0b1326",
+      "themeColor": "#0b1326"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
